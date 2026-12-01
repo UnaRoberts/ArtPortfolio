@@ -3,6 +3,15 @@
   --cobatblue: #c8ddf3;
 }
 
+@font-face {
+  font-family: myFont; /* set name */
+  src: url(MightySouly-lxggD.ttf); /* url of the font */
+}
+
+
+p {
+  font-family: myFont; /* use font */
+}
 
 
 body{
@@ -12,8 +21,9 @@ body{
 
 
 header h1 {
+    font-family: myFont;
     margin: 0;
-    font-size: clamp(3rem, 6vw, 5rem);
+    font-size: clamp(4rem, 8vw, 6rem);
 }
 
 header {
@@ -84,7 +94,7 @@ letter-spacing: 0cap;
 
 
 a:hover {
-  background-color: #005fc5;
+  background-color: #60bcd0;
   color: #ffffff;
   transform: translateY(-3px);
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
