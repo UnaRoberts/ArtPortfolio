@@ -9,13 +9,10 @@
 }
 
 
-p {
-  font-family: myFont; /* use font */
-}
-
 
 body{
   background-color: var(--black);
+ background-image: url('img/Roberts_FinalImage_01.jpg'); background-size: cover;
   font-family: Arial, Helvetica, sans-serif;
 }
 
