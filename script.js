@@ -1,4 +1,4 @@
-const images = document.querySelectorAll(".defaultcontainer img");
+const images = document.querySelectorAll(".hennacontainer img");
 
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
@@ -13,6 +13,7 @@ function showImage(index) {
         images[index].dataset.description || "";
 }
 
+// Open lightbox when an image is clicked
 images.forEach((img, index) => {
     img.addEventListener("click", () => {
         currentIndex = index;
@@ -21,6 +22,7 @@ images.forEach((img, index) => {
     });
 });
 
+// Next image button
 document.getElementById("next").addEventListener("click", (e) => {
     e.stopPropagation();
 
@@ -28,19 +30,28 @@ document.getElementById("next").addEventListener("click", (e) => {
     showImage(currentIndex);
 });
 
+// Previous image button
 document.getElementById("prev").addEventListener("click", (e) => {
     e.stopPropagation();
 
-    currentIndex =
-        (currentIndex - 1 + images.length) % images.length;
+    currentIndex = (currentIndex - 1 + images.length) % images.length;
     showImage(currentIndex);
 });
 
+// Close button
+document.querySelector(".close").addEventListener("click", (e) => {
+    e.stopPropagation();
+    lightbox.style.display = "none";
+});
+
+// Click outside image to close
 lightbox.addEventListener("click", () => {
     lightbox.style.display = "none";
 });
 
+// Keyboard controls
 document.addEventListener("keydown", (e) => {
+
     if (lightbox.style.display !== "flex") return;
 
     if (e.key === "ArrowRight") {
@@ -49,8 +60,7 @@ document.addEventListener("keydown", (e) => {
     }
 
     if (e.key === "ArrowLeft") {
-        currentIndex =
-            (currentIndex - 1 + images.length) % images.length;
+        currentIndex = (currentIndex - 1 + images.length) % images.length;
         showImage(currentIndex);
     }
 
@@ -58,8 +68,3 @@ document.addEventListener("keydown", (e) => {
         lightbox.style.display = "none";
     }
 });
-
-
-/*this is for lioghtboxes that flip through  */
-
-
