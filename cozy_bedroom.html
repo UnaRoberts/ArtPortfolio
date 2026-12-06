@@ -6,7 +6,7 @@
     <title>Home | Una Roberts</title>    
     
     <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="about.css">
+        <link rel="stylesheet" href="pages.css">
 
 
 </head>
@@ -51,3 +51,89 @@
 </div>
 
 </section>
+
+
+
+
+
+
+
+<section class="large-default-section">
+
+    <video controls width="1000">
+        <source src="img_cozy_bedroom/JPG_Version.mp4" type="video/mp4">
+    </video>
+
+
+</section>
+
+
+<section class="large-default-section">
+<h1>Final Images</h1>
+<div class="slideshow">
+
+    <button class="prev">&#10094;</button>
+
+    <img class="gallery-image" alt="">
+
+    <button class="next">&#10095;</button>
+
+</div>
+</section>
+
+
+
+
+
+
+
+
+<script>
+const slideshows = [
+  [
+    "img_cozy_bedroom/Final_Image_Render_1.jpg",
+    "img_cozy_bedroom/Final_Image_Render_2.jpg",
+    "img_cozy_bedroom/Final_Image_Render_3.jpg",
+    "img_cozy_bedroom/Final_Image_Render_4.jpg",
+    "img_cozy_bedroom/Final_Image_Render_5.jpg",
+    "img_cozy_bedroom/Final_Image_Render_6.jpg",
+    "img_cozy_bedroom/Final_Image_Render_7.jpg",
+    "img_cozy_bedroom/Final_Image_Render_8.jpg",
+    "img_cozy_bedroom/Final_Image_Render_9.jpg",
+    "img_cozy_bedroom/Final_Image_Render_10.jpg"
+  ]
+ 
+];
+
+document.querySelectorAll(".slideshow").forEach((slideshow, index) => {
+
+    const image = slideshow.querySelector(".gallery-image");
+    const prev = slideshow.querySelector(".prev");
+    const next = slideshow.querySelector(".next");
+
+    let current = 0;
+
+    image.src = slideshows[index][0];
+
+    next.addEventListener("click", () => {
+        current = (current + 1) % slideshows[index].length;
+        image.src = slideshows[index][current];
+    });
+
+    prev.addEventListener("click", () => {
+        current =
+            (current - 1 + slideshows[index].length) %
+            slideshows[index].length;
+
+        image.src = slideshows[index][current];
+    });
+});
+</script>
+
+
+
+
+
+
+</body>
+</html>

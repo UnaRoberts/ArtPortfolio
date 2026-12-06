@@ -1,3 +1,42 @@
+
+.large-default-section{
+  background-color: #5a5a5a;
+
+    width: 95%;
+    max-width: 1400px;
+
+    margin: 20px auto;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-sizing: border-box;
+    align-items: center;
+}
+
+
+
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px auto;
+}
+
+.video-wrapper video,
+.video-wrapper iframe {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+justify-content: center;
+    display: block;
+}
+
+
+
 /*these are for gallery images */
 
 
@@ -132,7 +171,7 @@
 }
 
 .slideshow img {
-    width: 600px;
+    width: 1000px;
     max-width: 80vw;
     height: auto;
     border-radius: 20px;
@@ -142,8 +181,8 @@
     background: white;
     border: none;
     border-radius: 50%;
-    width: 60px;
-    height: 60px;
-    font-size: 2rem;
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
     cursor: pointer;
 }

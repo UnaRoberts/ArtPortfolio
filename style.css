@@ -1,5 +1,5 @@
 :root{
-  --black: #ffffff;
+  --darkgray: #222222;
   --cobatblue: #c8ddf3;
 }
 
@@ -14,7 +14,7 @@
 
 body {
     margin: 0;
-     background-color: var(--black);
+     background-color: var(--darkgray);
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -159,10 +159,11 @@ height: 100vh;
 
 
 .default-section{
-  background-color: #b6e0e9;
+  background-color: #5a5a5a;
     background-size: cover;
     background-position: center;
 }
+
 
 
 
