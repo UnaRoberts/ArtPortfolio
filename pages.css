@@ -140,25 +140,7 @@ justify-content: center;
 }
 
 /*for flipping through lightboxes  */
-.nav-btn {
-    position: absolute;
-    background: rgba(255,255,255,0.8);
-    border: none;
-    border-radius: 50%;
-    width: 60px;
-    height: 60px;
 
-    font-size: 2rem;
-    cursor: pointer;
-}
-
-#prev {
-    left: 40px;
-}
-
-#next {
-    right: 40px;
-}
 
 
 /*for carousel*/
