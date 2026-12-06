@@ -151,7 +151,15 @@ header h1 {
 
 .spaceholder-section{
    background-image: url('img/Roberts_FinalImage_01.jpg'); background-size: cover;
-height: 70vh;
+height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.default-section{
+  background-color: #b6e0e9;
     background-size: cover;
     background-position: center;
 }

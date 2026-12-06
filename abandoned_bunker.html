@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Una Roberts</title>    
+    
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="pages.css">
+
+
+</head>
+<body>
+
+<section class="default-section">
+
+<div class="top-bar">
+<header>
+    <h1><a href="index.html" class="header-link">Una Roberts</a></h1>
+</header>
+
+<div class="nav-container">
+
+    <div class="dropdown">
+    <button class="dropbtn">PROJECTS</button>
+    <div class="dropdown-content">
+        <a href="abandoned_bunker.html">ABANDONED BUNKER</a>
+        <a href="cozy_bedroom.html">COZY BEDROOM</a>
+        <a href="birthday's_bite.html">BIRTHDAY'S BITE</a>
+    </div>
+    </div>
+
+<div class="dropdown">
+    <a href="henna.html" class="dropbtn">HENNA</a>
+</div>
+
+    <div class="dropdown">
+    <button class="dropbtn">SKETCHBOOK</button>
+    <div class="dropdown-content">
+        <a href="drawings.html">DRAWINGS</a>
+        <a href="paintings.html">PAINTINGS</a> 
+
+    </div>
+    </div>
+
+ <div class="dropdown">
+    <a href="contact.html" class="dropbtn">CONTACT</a>
+</div>
+
+ </div>
+</div>
+
+</section>
+
+
+
+
+<div class="slideshow">
+
+    <button class="prev">&#10094;</button>
+
+    <img class="gallery-image" alt="">
+
+    <button class="next">&#10095;</button>
+
+</div>
+
+<div class="slideshow">
+
+    <button class="prev">&#10094;</button>
+
+    <img class="gallery-image" alt="">
+
+    <button class="next">&#10095;</button>
+
+</div>
+
+
+<script>
+const slideshows = [
+  [
+    "img_henna/Henna_img_01.JPG",
+    "img_henna/Henna_img_02.JPG",
+    "img_henna/Henna_img_03.JPG"
+  ],
+  [
+    "img_henna/Henna_img_04.JPG",
+    "img_henna/Henna_img_05.JPG",
+    "img_henna/Henna_img_06.JPG"
+  ]
+];
+
+document.querySelectorAll(".slideshow").forEach((slideshow, index) => {
+
+    const image = slideshow.querySelector(".gallery-image");
+    const prev = slideshow.querySelector(".prev");
+    const next = slideshow.querySelector(".next");
+
+    let current = 0;
+
+    image.src = slideshows[index][0];
+
+    next.addEventListener("click", () => {
+        current = (current + 1) % slideshows[index].length;
+        image.src = slideshows[index][current];
+    });
+
+    prev.addEventListener("click", () => {
+        current =
+            (current - 1 + slideshows[index].length) %
+            slideshows[index].length;
+
+        image.src = slideshows[index][current];
+    });
+});
+</script>
+
+
+</body>
+</html>
