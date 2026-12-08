@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawings | Una Roberts</title>    
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+
+
+</head>
+<body>
+
+<section class="default-section">
+
+<div class="top-bar">
+<header>
+    <h1><a href="index.html" class="header-link">Una Roberts</a></h1>
+</header>
+
+<div class="nav-container">
+
+    <div class="dropdown">
+    <button class="dropbtn">PROJECTS</button>
+    <div class="dropdown-content">
+        <a href="abandoned_bunker.html">ABANDONED BUNKER</a>
+        <a href="cozy_bedroom.html">COZY BEDROOM</a>
+        <a href="birthday's_bite.html">BIRTHDAY'S BITE</a>
+        <a href="the_last_human">THE LAST HUMAN</a>
+
+    </div>
+    </div>
+
+<div class="dropdown">
+    <a href="henna.html" class="dropbtn">HENNA</a>
+</div>
+
+    <div class="dropdown">
+    <button class="dropbtn">SKETCHBOOK</button>
+    <div class="dropdown-content">
+        <a href="drawings.html">DRAWINGS</a>
+        <a href="paintings.html">PAINTINGS</a> 
+
+    </div>
+    </div>
+
+ <div class="dropdown">
+    <a href="contact.html" class="dropbtn">CONTACT</a>
+</div>
+
+ </div>
+</div>
+
+</section>
+
+
+
+<main>
+    <section class="large-default-section">
+        <h2>Drawings</h2>
+        <p>
+    Drawings from life and references        </p>
+    </section>
+
+ 
+
+
+<div class="defaultcontainer">
+<img src="img_moreArt/NYC_Sketch_01.jpg" alt="">
+<img src="img_moreArt/NYC_Sketch_02.jpg" alt="">
+<img src="img_moreArt/NYC_Sketch_03.jpg" alt="">
+<img src="img_moreArt/NYC_Sketch_04.jpg" alt="">
+
+
+
+
+
+
+
+</div>
+
+<div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+
+    <img id="lightbox-img" src="" alt="">
+
+    <p id="lightbox-description"></p>
+</div>
+
+<script>
+
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxDescription = document.getElementById("lightbox-description");
+
+document.querySelectorAll(".defaultcontainer img").forEach(img => {
+    img.addEventListener("click", () => {
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+
+        lightboxDescription.textContent =
+            img.dataset.description || "";
+    });
+});
+
+
+lightbox.addEventListener("click", () => {
+    lightbox.style.display = "none";
+});
+
+document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+        lightbox.style.display = "none";
+    }
+});
+
+
+
+</script>
+
+
+
+
+
+
+</body>
+</html>

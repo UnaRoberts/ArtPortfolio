@@ -1,4 +1,4 @@
-const images = document.querySelectorAll(".gallerycontainer img");
+const images = document.querySelectorAll(".hennacontainer img");
 
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
