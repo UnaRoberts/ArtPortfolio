@@ -3,95 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Una Roberts</title>    
+    <title>Home | Luca Tanzilo</title>    
     
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="gallery.css">
+
 
 
 </head>
 <body>
 
-<section class="spaceholder-section">
+    
+    <section class="default-section">
 
-<div class="top-bar">
-<header>
-    <h1><a href="index.html" class="header-link">Una Roberts</a></h1>
-</header>
+        <div class="top-bar">
+            <header>
+                <h1><a href="index.html" class="header-link">Luca Tanzilo</a></h1>
+            </header>
 
-<div class="nav-container">
+            <div class="nav-container">
 
-    <div class="dropdown">
-    <button class="dropbtn">PROJECTS</button>
-    <div class="dropdown-content">
-        <a href="abandoned_bunker.html">ABANDONED BUNKER</a>
-        <a href="cozy_bedroom.html">COZY BEDROOM</a>
-        <a href="birthday's_bite.html">BIRTHDAY'S BITE</a>
-        <a href="the_last_human.html">THE LAST HUMAN</a>
+                <div class="dropdown">
+                    <a href="index.html" class="dropbtn">GALLERY</a>
+                </div>
 
-    </div>
-    </div>
+                <div class="dropdown">
+                    <a href="about.html" class="dropbtn">ABOUT</a>
+                </div>
+                <div class="dropdown">
+                    <a href="contact.html" class="dropbtn">CONTACT</a>
+                </div>
+            </div> <!-- nav-container -->
+        </div> <!-- top-bar -->
 
-<div class="dropdown">
-    <a href="henna.html" class="dropbtn">HENNA</a>
-</div>
-
-    <div class="dropdown">
-    <button class="dropbtn">SKETCHBOOK</button>
-    <div class="dropdown-content">
-        <a href="drawings.html">DRAWINGS</a>
-        <a href="paintings.html">PAINTINGS</a> 
-
-    </div>
-    </div>
-
- <div class="dropdown">
-    <a href="contact.html" class="dropbtn">CONTACT</a>
-</div>
-
- </div>
-</div>
-
-</section>
-
-
-<div class="video-wrapper">
-    <video controls width="1000">
-        <source src="reel/Reel.mp4" type="video/mp4">
-    </video>
-</div>
-
-
-<!--TODO
-
-
-
--->
-
-
-
-<section class="aboutcontainer">
-
-    <img src="img/IMG_5226.jpg" alt="Portrait of Una Roberts">
-
-    <div>
-        <h2>About Me</h2>
-
-       <p>
-        My name is Úna Roberts and I am a senior at Columbia College Chicago. I am pursuing a degree in animation with a minor in programming, am enrolled in the Combined Degree program and have started my master's in Arts Management. I have been doing art since I was very young, and have experience with drawing, traditional and digital, painting, block prints, sculpture and collage. I have now focused in on computer animation as my main medium. I love telling stories through art and giving people a place to escape to. I have experience in Autodesk Maya, Nuke, Toon Boom Harmony, Storyboard Pro and the Adobe Suite. 
-     </p>
     </section>
 
+
+
+    <main>
+    
+
+
+        <div class="gallerycontainer">
+
+
+
+            <img src="img_gallery/gallery_19.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_18.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_17.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_16.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_15.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_14.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_13.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_12.jpg" alt=""
+            data-description="x">
+            <img src="img_gallery/gallery_11.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_10.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_09.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_08.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_07.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_06.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_05.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_04.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_03.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_02.jpg" alt=""
+             data-description="x">
+            <img src="img_gallery/gallery_01.jpg" alt=""
+             data-description="x">
+
+
+           
+
+
+
+
+
+
+        </div>
+
+
+
+        
+       <div id="lightbox" class="lightbox">
+
+    <span class="close">&times;</span>
+
+    <div class="lightbox-content">
+        <button id="prev" class="lightbox-btn">❮</button>
+
+        <img id="lightbox-img" src="" alt="">
+
+        <button id="next" class="lightbox-btn">❯</button>
     </div>
 
-</section>
-
-
+    <p id="lightbox-description"></p>
 
 </div>
 
 
 
+        <script src="script.js"></script>
+
+    </main>
 
 </body>
 </html>
